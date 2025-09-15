@@ -8,9 +8,9 @@ setlocal enabledelayedexpansion
 :: ================================================
 
 REM -- Configuration des chemins --
-set PYTHON_PATH="C:\Users\HUAWEI\Desktop\internship\PGLPI\GLPI_Auto\.venv\Scripts\python.exe"
-set SCRIPT_PATH="C:\Users\HUAWEI\Desktop\internship\PGLPI\GLPI_Auto\scripts\glpi_watcher.py"
-set LOG_FILE="C:\Users\HUAWEI\Desktop\internship\PGLPI\GLPI_Auto\logs.txt"
+set PYTHON_PATH="C:\Users\pc\Documents\Stage2\PWGLPI\.venv\Scripts\python.exe"
+set SCRIPT_PATH="C:\Users\pc\Documents\Stage2\PWGLPI\scripts\glpi_watcher.py"
+set LOG_FILE="C:\Users\pc\Documents\Stage2\PWGLPI\logs.txt"
 set PBI_PATH="C:\Program Files\Microsoft Power BI Desktop\bin\PBIDesktop.exe"
 
 REM -- Vérification des fichiers --

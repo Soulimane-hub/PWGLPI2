@@ -79,3 +79,42 @@ ValueError: Colonnes manquantes: {'Attribué à - Technicien', 'Titre', 'ID', 'D
 2025-07-28 09:26:13,679 - Traitement initial du fichier : export_glpi.csv
 2025-07-28 09:26:13,787 - Lancement du fichier PBIX existant : C:\Users\HUAWEI\Desktop\internship\PGLPI\GLPI_Auto\dashboard\AutoGLPI_V2.pbix
 2025-07-28 09:26:13,805 - === Service GLPI Auto démarré ===
+2025-07-28 11:11:58,204 - Traitement initial du fichier : export_glpi.csv
+2025-07-28 11:11:58,502 - Erreur lors du lancement de Power BI : Power BI Desktop introuvable à l'emplacement : C:\Program Files\Microsoft Power BI Desktop\bin\PBIDesktop.exe
+Traceback (most recent call last):
+  File "C:\Users\pc\Documents\Stage2\PWGLPI\scripts\glpi_watcher.py", line 89, in launch_powerbi
+    raise FileNotFoundError(f"Power BI Desktop introuvable à l'emplacement : {PBI_PATH}")
+FileNotFoundError: Power BI Desktop introuvable à l'emplacement : C:\Program Files\Microsoft Power BI Desktop\bin\PBIDesktop.exe
+2025-07-28 11:11:58,509 - === Service GLPI Auto démarré ===
+2025-07-28 11:13:11,183 - Traitement initial du fichier : export_glpi.csv
+2025-07-28 11:13:11,308 - Erreur lors du lancement de Power BI : Power BI Desktop introuvable à l'emplacement : C:\Program Files\Microsoft Power BI Desktop\bin\PBIDesktop.exe
+Traceback (most recent call last):
+  File "C:\Users\pc\Documents\Stage2\PWGLPI\scripts\glpi_watcher.py", line 89, in launch_powerbi
+    raise FileNotFoundError(f"Power BI Desktop introuvable à l'emplacement : {PBI_PATH}")
+FileNotFoundError: Power BI Desktop introuvable à l'emplacement : C:\Program Files\Microsoft Power BI Desktop\bin\PBIDesktop.exe
+2025-07-28 11:13:11,311 - === Service GLPI Auto démarré ===
+2025-07-28 11:14:46,101 - Traitement initial du fichier : export_glpi.csv
+2025-07-28 11:14:46,196 - Erreur lors du lancement de Power BI : Power BI Desktop introuvable à l'emplacement : C:\Program Files\Microsoft Power BI Desktop\bin\PBIDesktop.exe
+Traceback (most recent call last):
+  File "C:\Users\pc\Documents\Stage2\PWGLPI\scripts\glpi_watcher.py", line 89, in launch_powerbi
+    raise FileNotFoundError(f"Power BI Desktop introuvable à l'emplacement : {PBI_PATH}")
+FileNotFoundError: Power BI Desktop introuvable à l'emplacement : C:\Program Files\Microsoft Power BI Desktop\bin\PBIDesktop.exe
+2025-07-28 11:14:46,198 - === Service GLPI Auto démarré ===
+2025-07-28 11:24:13,986 - Traitement initial du fichier : export_glpi.csv
+2025-07-28 11:24:14,275 - Erreur lors du lancement de Power BI : Power BI Desktop introuvable à l'emplacement : C:\Program Files\Microsoft Power BI Desktop\bin\PBIDesktop.exe
+Traceback (most recent call last):
+  File "C:\Users\pc\Documents\stage2\PWGLPI\scripts\glpi_watcher.py", line 89, in launch_powerbi
+    raise FileNotFoundError(f"Power BI Desktop introuvable à l'emplacement : {PBI_PATH}")
+FileNotFoundError: Power BI Desktop introuvable à l'emplacement : C:\Program Files\Microsoft Power BI Desktop\bin\PBIDesktop.exe
+2025-07-28 11:24:14,283 - === Service GLPI Auto démarré ===
+
+2025-07-28 11:26:05,070 - Traitement initial du fichier : export_glpi.csv
+2025-07-28 11:26:05,173 - Erreur lors du lancement de Power BI : Power BI Desktop introuvable à l'emplacement : C:\Program Files\Microsoft Power BI Desktop\bin\PBIDesktop.exe
+Traceback (most recent call last):
+  File "C:\Users\pc\Documents\stage2\PWGLPI\scripts\glpi_watcher.py", line 89, in launch_powerbi
+    raise FileNotFoundError(f"Power BI Desktop introuvable à l'emplacement : {PBI_PATH}")C:\Program Files\Microsoft Power BI Desktop
+FileNotFoundError: Power BI Desktop introuvable à l'emplacement : \bin\PBIDesktop.exe
+2025-07-28 11:26:05,176 - === Service GLPI Auto démarré ===
+2025-07-28 11:36:54,232 - Traitement initial du fichier : export_glpi.csv
+2025-07-28 11:36:54,411 - Lancement du fichier PBIX existant : C:\Users\pc\Documents\Stage2\PWGLPI\dashboard\AutoGLPI_V2[1].pbix
+2025-07-28 11:36:54,529 - === Service GLPI Auto démarré ===

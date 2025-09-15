@@ -9,11 +9,11 @@ import smtplib
 from email.message import EmailMessage
 import os
 # CONFIG - CHANGE ONLY THESE VARIABLES FOR DEPLOYMENT
-BASE_DIR = r"C:\Users\HUAWEI\Desktop\internship\PGLPI\GLPI_Auto"
+BASE_DIR = r"C:\Users\pc\Documents\Stage2\PWGLPI"
 INPUT_DIR = os.path.join(BASE_DIR, "raw")
 OUTPUT_FILE = os.path.join(BASE_DIR, "processed", "cleaned_latest.csv")
 LOG_FILE = os.path.join(BASE_DIR, "logs.txt")
-PBI_PATH = r"C:\Program Files\Microsoft Power BI Desktop\bin\PBIDesktop.exe"
+PBI_PATH = r"C:\Program Files\WindowsApps\Microsoft.MicrosoftPowerBIDesktop_2.145.1262.0_x64__8wekyb3d8bbwe\bin\PBIDesktop.exe"
 
 # Configuration du logging
 logging.basicConfig(
@@ -81,8 +81,9 @@ def clean_data(df):
         raise
 
 def launch_powerbi():
-    dashboard_path = os.path.join(BASE_DIR, "dashboard", "AutoGLPI_V2.pbix")
+    dashboard_path = os.path.join(BASE_DIR, "dashboard", "AutoGLPI_V2[1].pbix")
     csv_path = os.path.join(BASE_DIR, "processed", "cleaned_latest.csv")
+    PBI_PATH = r"C:\Program Files\WindowsApps\Microsoft.MicrosoftPowerBIDesktop_2.145.1262.0_x64__8wekyb3d8bbwe\bin\PBIDesktop.exe"
 
     try:
         if not os.path.exists(PBI_PATH):
